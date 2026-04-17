@@ -127,7 +127,7 @@ export function RitualsTimeline() {
                   </div>
                   
                   <div className="space-y-2">
-                    <h3 className="font-serif text-2xl font-semibold text-primary">{ritual.titleTe}</h3>
+                    <h3 className="font-telugu text-2xl font-semibold text-primary">{ritual.titleTe}</h3>
                     <h4 className="text-lg font-medium text-accent">{ritual.titleEn}</h4>
                     <div className="flex flex-col gap-1 text-sm text-foreground/80 md:text-base">
                       <span className="font-semibold">{ritual.date}</span>
