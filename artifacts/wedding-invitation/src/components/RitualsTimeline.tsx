@@ -32,7 +32,7 @@ const rituals: Ritual[] = [
   {
     id: "pelliraata",
     titleEn: "Pelli Raata",
-    titleTe: "పెళ్లి రాట",
+    titleTe: "పెళ్లి రాత",
     date: "6 May 2026 (Wednesday)",
     time: "8:32 AM",
     desc: "The ceremonial erection of the wedding pole, marking the commencement of wedding festivities.",
@@ -50,19 +50,19 @@ const rituals: Ritual[] = [
   {
     id: "pratanam",
     titleEn: "Pratanam",
-    titleTe: "ప్రధానము",
+    titleTe: "ప్రతనం",
     date: "6 May 2026 & 7 May 2026",
     time: "2:00 PM (6th) | 1:30 PM – 2:30 PM (7th)",
     desc: "Exchange of formal vows and traditional gifts between the families.",
     image: "/ritual-pratanam.png",
   },
   {
-    id: "ooregimpu",
-    titleEn: "Baraat Procession",
-    titleTe: "ఊరేగింపు",
+    id: "departure",
+    titleEn: "Departure to Mandapam",
+    titleTe: "కళ్యాణ మండప బయలుదేరడం",
     date: "7 May 2026",
-    time: "2:00 PM",
-    desc: "The bride and groom set off from home in a grand procession, accompanied by family and loved ones, journeying together to the sacred marriage venue.",
+    time: "1:30 PM – 2:30 PM",
+    desc: "The grand procession towards the wedding venue.",
     image: "/ritual-departure.png",
   },
   {
@@ -127,7 +127,7 @@ export function RitualsTimeline() {
                   </div>
                   
                   <div className="space-y-2">
-                    <h3 className="font-telugu text-2xl font-semibold text-primary">{ritual.titleTe}</h3>
+                    <h3 className="font-serif text-2xl font-semibold text-primary">{ritual.titleTe}</h3>
                     <h4 className="text-lg font-medium text-accent">{ritual.titleEn}</h4>
                     <div className="flex flex-col gap-1 text-sm text-foreground/80 md:text-base">
                       <span className="font-semibold">{ritual.date}</span>
