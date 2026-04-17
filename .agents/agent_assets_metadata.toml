@@ -1,0 +1,62 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "h-vXrx2LtHfKRZwYsZWMU"
+uri = "file://artifacts/wedding-invitation/public/hero-bg.png"
+type = "image"
+title = "Traditional Hindu wedding mandap background"
+
+[[generated]]
+id = "aEh07CbVN46BcvT32j1al"
+uri = "file://artifacts/wedding-invitation/public/ritual-pasupu.png"
+type = "image"
+title = "Buying turmeric ritual setup"
+
+[[generated]]
+id = "BI5j36rqmvXjFQSpnTsdr"
+uri = "file://artifacts/wedding-invitation/public/ritual-shopping.png"
+type = "image"
+title = "Gold and traditional silk clothes"
+
+[[generated]]
+id = "yF3fK55Ee3PrIAsBMllU1"
+uri = "file://artifacts/wedding-invitation/public/ritual-pelli-raata.png"
+type = "image"
+title = "Pelli Raata ritual decoration"
+
+[[generated]]
+id = "nhbZdYUxLzyzOmzhgLpuc"
+uri = "file://artifacts/wedding-invitation/public/ritual-pelli-koduku.png"
+type = "image"
+title = "Pelli Koduku haldi ceremony"
+
+[[generated]]
+id = "MJjwzQMLrDtq8vRAorQrz"
+uri = "file://artifacts/wedding-invitation/public/ritual-pratanam.png"
+type = "image"
+title = "Pratanam ritual elements"
+
+[[generated]]
+id = "M0Q1IchXPh5xkTPv25xbD"
+uri = "file://artifacts/wedding-invitation/public/ritual-departure.png"
+type = "image"
+title = "Departure to mandap elements"
+
+[[generated]]
+id = "dA_5YPqG_caXWsm4nbp-y"
+uri = "file://artifacts/wedding-invitation/public/ritual-wedding.png"
+type = "image"
+title = "Main wedding ceremony setup"
+
+[[generated]]
+id = "AFc53xVwajAsajnv6rwHV"
+uri = "file://artifacts/wedding-invitation/public/gallery-1.png"
+type = "image"
+title = "Gallery haldi bowl"
+
+[[generated]]
+id = "uwlogy5xZiseRmkiaSbU7"
+uri = "file://artifacts/wedding-invitation/public/gallery-2.png"
+type = "image"
+title = "Gallery glowing diyas"
