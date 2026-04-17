@@ -32,7 +32,7 @@ const rituals: Ritual[] = [
   {
     id: "pelliraata",
     titleEn: "Pelli Raata",
-    titleTe: "పెళ్లి రాత",
+    titleTe: "పెళ్లి రాట",
     date: "6 May 2026 (Wednesday)",
     time: "8:32 AM",
     desc: "The ceremonial erection of the wedding pole, marking the commencement of wedding festivities.",
