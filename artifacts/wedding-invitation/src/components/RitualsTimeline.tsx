@@ -50,7 +50,7 @@ const rituals: Ritual[] = [
   {
     id: "pratanam",
     titleEn: "Pratanam",
-    titleTe: "ప్రతనం",
+    titleTe: "ప్రధానము",
     date: "6 May 2026 & 7 May 2026",
     time: "2:00 PM (6th) | 1:30 PM – 2:30 PM (7th)",
     desc: "Exchange of formal vows and traditional gifts between the families.",
