@@ -1,23 +1,51 @@
-import { useState } from "react";
+import { useState, useRef, useEffect } from "react";
 import { motion } from "framer-motion";
 import { Volume2, VolumeX } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 export function HeroSection() {
-  const [isMuted, setIsMuted] = useState(true);
+  const [isPlaying, setIsPlaying] = useState(false);
+  const audioRef = useRef<HTMLAudioElement>(null);
 
-  const toggleMute = () => {
-    setIsMuted(!isMuted);
+  useEffect(() => {
+    const audio = audioRef.current;
+    if (!audio) return;
+    audio.volume = 0.4;
+    audio.loop = true;
+  }, []);
+
+  const toggleMusic = () => {
+    const audio = audioRef.current;
+    if (!audio) return;
+
+    if (isPlaying) {
+      audio.pause();
+      setIsPlaying(false);
+    } else {
+      audio.play().then(() => {
+        setIsPlaying(true);
+      }).catch(() => {
+        setIsPlaying(false);
+      });
+    }
   };
 
   return (
     <section className="relative flex min-h-[100dvh] w-full flex-col items-center justify-center overflow-hidden bg-background">
+      {/* Hidden Audio Element */}
+      <audio
+        ref={audioRef}
+        src="https://assets.mixkit.co/music/preview/mixkit-indian-summer-668.mp3"
+        loop
+        preload="none"
+      />
+
       {/* Background Image */}
-      <div 
+      <div
         className="absolute inset-0 z-0 bg-cover bg-center bg-no-repeat opacity-40 mix-blend-multiply"
         style={{ backgroundImage: "url('/hero-bg.png')" }}
       />
-      
+
       {/* Gradient Overlay */}
       <div className="absolute inset-0 z-0 bg-gradient-to-b from-background/40 via-background/60 to-background" />
 
@@ -56,20 +84,24 @@ export function HeroSection() {
       </div>
 
       {/* Music Player Toggle */}
-      <motion.div 
+      <motion.div
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
         transition={{ delay: 3 }}
-        className="absolute bottom-8 right-8 z-20"
+        className="absolute bottom-8 right-8 z-20 flex flex-col items-center gap-2"
       >
         <Button
           variant="outline"
           size="icon"
-          onClick={toggleMute}
+          onClick={toggleMusic}
           className="h-12 w-12 rounded-full border-accent bg-background/50 text-accent backdrop-blur-sm hover:bg-accent/20 hover:text-accent shadow-[0_0_15px_rgba(201,146,42,0.3)] transition-all duration-300"
+          title={isPlaying ? "Pause music" : "Play music"}
         >
-          {isMuted ? <VolumeX className="h-5 w-5" /> : <Volume2 className="h-5 w-5" />}
+          {isPlaying ? <Volume2 className="h-5 w-5" /> : <VolumeX className="h-5 w-5" />}
         </Button>
+        <span className="text-xs text-accent/70 tracking-wide">
+          {isPlaying ? "Music On" : "Music Off"}
+        </span>
       </motion.div>
     </section>
   );

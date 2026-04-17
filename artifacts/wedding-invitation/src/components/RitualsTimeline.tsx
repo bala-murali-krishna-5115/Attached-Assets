@@ -66,6 +66,15 @@ const rituals: Ritual[] = [
     image: "/ritual-departure.png",
   },
   {
+    id: "ooregimpu",
+    titleEn: "Baraat Procession",
+    titleTe: "ఊరేగింపు",
+    date: "7 May 2026",
+    time: "2:00 PM",
+    desc: "The bride and groom set off from home in a grand procession, accompanied by family and loved ones, journeying together to the sacred marriage venue.",
+    image: "/ritual-departure.png",
+  },
+  {
     id: "wedding",
     titleEn: "Wedding Ceremony",
     titleTe: "వివాహం",
