@@ -57,15 +57,6 @@ const rituals: Ritual[] = [
     image: "/ritual-pratanam.png",
   },
   {
-    id: "departure",
-    titleEn: "Departure to Mandapam",
-    titleTe: "కళ్యాణ మండప బయలుదేరడం",
-    date: "7 May 2026",
-    time: "1:30 PM – 2:30 PM",
-    desc: "The grand procession towards the wedding venue.",
-    image: "/ritual-departure.png",
-  },
-  {
     id: "ooregimpu",
     titleEn: "Baraat Procession",
     titleTe: "ఊరేగింపు",
