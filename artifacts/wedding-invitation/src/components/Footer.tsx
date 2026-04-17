@@ -30,6 +30,10 @@ export function Footer() {
           <div className="mx-4 text-accent">✧</div>
           <div className="h-px flex-1 bg-accent/40" />
         </div>
+
+        <p className="mt-8 font-telugu text-2xl font-semibold tracking-wide text-accent md:text-3xl">
+          ధన్యవాదాలు
+        </p>
       </div>
     </footer>
   );

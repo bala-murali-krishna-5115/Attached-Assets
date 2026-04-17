@@ -52,6 +52,15 @@ export function HeroSection() {
       {/* Content */}
       <div className="z-10 flex flex-col items-center space-y-8 px-4 text-center">
         <motion.div
+          initial={{ opacity: 0, y: -10 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 1.2, delay: 0.2 }}
+          className="font-telugu text-lg font-semibold tracking-wider text-accent drop-shadow-sm md:text-xl"
+        >
+          ॥ శ్రీ గణేశాయ నమః ॥
+        </motion.div>
+
+        <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 1, delay: 0.5 }}
